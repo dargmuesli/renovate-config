@@ -1,3 +1,9 @@
+## [1.6.2](https://github.com/dargmuesli/renovate-config/compare/1.6.1...1.6.2) (2026-11-30)
+
+### Bug Fixes
+
+* **deb:** look up all suites of a release at once ([#72](https://github.com/dargmuesli/renovate-config/issues/72)) ([1a35bbe](https://github.com/dargmuesli/renovate-config/commit/1a35bbe6139cad113ced77d75864ee639e7304de))
+
 ## [1.6.1](https://github.com/dargmuesli/renovate-config/compare/1.6.0...1.6.1) (2026-11-30)
 
 ### Bug Fixes
