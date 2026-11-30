@@ -118,6 +118,11 @@
       "matchPackageNames": ["portainer/agent"]
     },
     {
+      "allowedVersions": "!/^12\\.23\\.0$/",
+      "description": "pnpm 12.23.0 fails offline installs after `pnpm fetch` in Docker builds with ERR_PNPM_NO_OFFLINE_META",
+      "matchPackageNames": ["pnpm"]
+    },
+    {
       "description": "the playwright image is tracked through its npm package by a custom manager, which applies npm's minimum release age, so the image never updates without the package",
       "enabled": false,
       "matchManagers": ["dockerfile"],
