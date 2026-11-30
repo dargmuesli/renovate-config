@@ -1,3 +1,9 @@
+## [1.6.1](https://github.com/dargmuesli/renovate-config/compare/1.6.0...1.6.1) (2026-11-30)
+
+### Bug Fixes
+
+* **pnpm:** skip 12.23.0 ([#76](https://github.com/dargmuesli/renovate-config/issues/76)) ([38c718b](https://github.com/dargmuesli/renovate-config/commit/38c718bb7bfeb0af8b5adc6ce3a7ee13f40c22aa))
+
 ## [1.6.0](https://github.com/dargmuesli/renovate-config/compare/1.5.0...1.6.0) (2026-11-24)
 
 ### Features
