@@ -1,7 +1,7 @@
 {
   "description": "Preset for Renovate",
   "devDependencies": {
-    "renovate": "^44.0.0"
+    "renovate": "^45.0.0"
   },
   "homepage": "https://github.com/dargmuesli/renovate",
   "license": "MIT",
