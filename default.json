@@ -49,6 +49,9 @@
     "enabled": true
   },
   "ignorePresets": [":ignoreModulesAndTests"],
+  "lockFileMaintenance": {
+    "schedule": ["* * * * 1"]
+  },
   "major": {
     "automerge": false
   },
@@ -177,7 +180,7 @@
     }
   ],
   "printConfig": true,
-  "schedule": ["before 6am on monday"],
+  "schedule": ["* * * * 1"],
   "timezone": "Europe/Berlin",
   "vulnerabilityAlerts": {
     "semanticCommitType": "fix"
