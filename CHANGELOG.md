@@ -1,3 +1,9 @@
+## [1.6.3](https://github.com/dargmuesli/renovate-config/compare/1.6.2...1.6.3) (2026-12-07)
+
+### Bug Fixes
+
+* **schedule:** run on all of monday ([#78](https://github.com/dargmuesli/renovate-config/issues/78)) ([d7b3337](https://github.com/dargmuesli/renovate-config/commit/d7b33378ea4527a9a9be5bb6baac2904a64f226d))
+
 ## [1.6.2](https://github.com/dargmuesli/renovate-config/compare/1.6.1...1.6.2) (2026-11-30)
 
 ### Bug Fixes
