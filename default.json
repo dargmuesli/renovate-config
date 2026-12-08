@@ -100,9 +100,9 @@
       "matchUpdateTypes": ["digest", "pinDigest"]
     },
     {
-      "description": "a base image ends up in the built or deployed image, so its update releases like a runtime dependency",
-      "matchManagers": ["docker-compose", "dockerfile"],
-      "semanticCommitType": "fix"
+      "description": "only a vulnerability fix releases, through `vulnerabilityAlerts`, whose settings override every package rule; routine updates ship with the next release that has another reason",
+      "matchPackageNames": ["*"],
+      "semanticCommitType": "chore"
     },
     {
       "description": "a patch of a 0.x version is offered beside its next minor",
