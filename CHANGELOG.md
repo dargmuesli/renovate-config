@@ -1,3 +1,9 @@
+## [1.7.0](https://github.com/dargmuesli/renovate-config/compare/1.6.3...1.7.0) (2026-12-08)
+
+### Features
+
+* **release:** release only vulnerability fixes ([#79](https://github.com/dargmuesli/renovate-config/issues/79)) ([dcf5579](https://github.com/dargmuesli/renovate-config/commit/dcf557915a1d997740a41c5089d637d3a41248d6))
+
 ## [1.6.3](https://github.com/dargmuesli/renovate-config/compare/1.6.2...1.6.3) (2026-12-07)
 
 ### Bug Fixes
