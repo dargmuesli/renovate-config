@@ -1,3 +1,9 @@
+## [1.8.0](https://github.com/dargmuesli/renovate-config/compare/1.7.0...1.8.0) (2026-12-15)
+
+### Features
+
+* **dockerfile:** update alpine package pins ([#81](https://github.com/dargmuesli/renovate-config/issues/81)) ([e4b241d](https://github.com/dargmuesli/renovate-config/commit/e4b241d0da5d23908621c7afda25f5af4acc47ee))
+
 ## [1.7.0](https://github.com/dargmuesli/renovate-config/compare/1.6.3...1.7.0) (2026-12-08)
 
 ### Features
