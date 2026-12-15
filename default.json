@@ -26,6 +26,15 @@
     },
     {
       "customType": "regex",
+      "datasourceTemplate": "repology",
+      "managerFilePatterns": ["/^Dockerfile$/"],
+      "matchStrings": [
+        "#\\s+renovate:\\s+datasource=repology\\s+depName=(?<depName>\\S+)\\s+(?:ARG|ENV)\\s+\\S+_VERSION=\"(?<currentValue>[^\"]+)\""
+      ],
+      "versioningTemplate": "loose"
+    },
+    {
+      "customType": "regex",
       "datasourceTemplate": "npm",
       "depNameTemplate": "mcr.microsoft.com/playwright",
       "managerFilePatterns": ["/^Dockerfile$/"],
